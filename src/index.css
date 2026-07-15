@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Reset */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  min-height:100%;
+}
+body {
+  background: #050816;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at center,
+      rgba(0,229,255,.12),
+      transparent 60%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+body{
+  background:#050816;
+  color:white;
+  overflow-x:hidden;
+  font-family:Inter, sans-serif;
+  cursor: none;
+}
+
+canvas{
+  display:block;
+}
+
+button{
+    transition:all .35s ease;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
